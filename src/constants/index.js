@@ -12,6 +12,7 @@ import {
   ruby,
   ootd,
   oldsite,
+  photocull,
   smr,
   terraform,
   macos,
@@ -183,6 +184,15 @@ const projects = [
   },
   {
     id: 'project-2',
+    name: 'photo-cull',
+    description:
+      'Finds duplicate, near-duplicate, and poor-quality photos and videos, then lets you review and quarantine them. Everything runs locally and nothing is deleted automatically.',
+    image: photocull,
+    repo: 'https://github.com/mscrivo/photo-cull',
+    tags: ['Windows', 'Linux', 'Photography', 'Python'],
+  },
+  {
+    id: 'project-3',
     name: 'SMR Computer Services',
     description:
       'My side business — a local partner for custom PC builds, networks, surveillance, remote support, and software, serving homes and small businesses across the Greater Toronto Area.',
@@ -191,7 +201,7 @@ const projects = [
     demo: 'https://smrcomputers.ca/',
   },
   {
-    id: 'project-3',
+    id: 'project-4',
     name: 'Old Website',
     description: 'This was my old website circa 2000-2010 just for nostalgia.',
     image: oldsite,
